@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Dessert Selector 2.0</h1>
+    <div class="dessert-container">
+        <div class="dessert-card" onclick="showDessert('cake', event)">Cake</div>
+        <div class="dessert-card" onclick="showDessert('gulab', event)">Gulab Jamun</div>
+        <div class="dessert-card" onclick="showDessert('icecream', event)">Ice Cream</div>
+        <div class="dessert-card" onclick="showDessert('kalakand', event)">Kalakand</div>
+    </div>
+
+    <div id="dessert-details" class="hidden">
+        <img id="dessert-img" src="https://www.justbake.in/userfiles/jb-15.jpg" alt="Dessert Image">
+        <h2 id="dessert-name"></h2>
+        <p id="dessert-description"></p>
+        <ul id="dessert-ingredients"></ul>
+        <button onclick="resetSelection()">Clear Selection</button>
+    </div>
+
+    <p id="default-message">Select a dessert to view details</p>
+    <script src="script.js"></script>
+</body>
+</html>

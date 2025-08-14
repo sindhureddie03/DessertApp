@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    background: #fff8f0;
+}
+
+h1 {
+    color: #ff6f61;
+}
+
+.dessert-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.dessert-card {
+    padding: 15px 20px;
+    background: #f3d9dc;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.dessert-card:hover {
+    background: #ffb3b3;
+    transform: scale(1.05);
+}
+
+.active {
+    border: 2px solid #ff6f61;
+    background: #ffb3b3;
+}
+
+#dessert-details {
+    margin-top: 20px;
+    padding: 15px;
+    background: #ffe6e6;
+    border-radius: 8px;
+    display: inline-block;
+    text-align: center;
+}
+
+#dessert-img {
+    max-width: 200px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+#dessert-ingredients {
+    list-style-position: inside; 
+    text-align: left;            
+    padding-left: 0;              
+    display: inline-block;        
+}
+
+.hidden {
+    display: none;
+}
+
+button {
+    background: #ff6f61;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 10px auto 0 auto; /* centers horizontally */
+    cursor: pointer;
+    border-radius: 5px;
+    display: block; /* ensures it's on its own line */
+}
+
+
+button:hover {
+    background: #e05550;
+}
